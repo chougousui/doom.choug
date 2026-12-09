@@ -4,7 +4,7 @@
   :demand t
   :config
   ;; 统一配置 Verb 的 JSON 响应模式、默认请求 Header 和空响应显示行为
-  (setq verb-json-use-mode #'json-mode
+  (setq verb-json-use-mode #'json-ts-mode
         verb-base-headers '(("Accept" . "application/json"))
         verb-auto-show-headers-buffer 'when-empty)
 
